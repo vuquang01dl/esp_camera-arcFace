@@ -1,0 +1,12 @@
+{
+  "admin": {
+    "password": "$2b$12$e7Lalw3UYX1TqKzWa3BYfuRAY8eZVEJLq9IBQc/9gLWVzQlp.FzJ6",
+    "role": "admin",
+    "active": true
+  },
+  "user": {
+    "password": "$2b$12$p7shNVaNmlfMwC7WAxT5j.vyoC.Ehmqaj.nz/un4iv6ez0ENQdknq",
+    "role": "user",
+    "active": true
+  }
+}
